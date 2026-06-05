@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "reports": "Reports",
+    "prescriptions": "Prescriptions",
+    "chat": "AI Chat",
+    "firstAid": "First Aid",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "healthOverview": "Health Overview",
+    "totalReports": "Total Reports",
+    "prescriptions": "Prescriptions",
+    "activeReminders": "Active Reminders",
+    "detectedRisks": "Detected Risks",
+    "lastAnalysis": "Last Analysis",
+    "recentAnalyses": "Recent Analyses",
+    "noReminders": "No active reminders.",
+    "noReports": "No recent reports.",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "prescriptions": {
+    "title": "Prescription Scanner",
+    "subtitle": "Upload your handwritten or printed prescription to extract precise dosages.",
+    "dropHere": "Drop Prescription Here",
+    "supports": "Supports PDF, PNG, JPG files",
+    "browse": "Browse Files",
+    "extracted": "Extracted Medications",
+    "purpose": "Purpose & Usage",
+    "sideEffects": "Side Effects",
+    "setReminder": "Set Reminder",
+    "reminderSet": "Reminder Set",
+    "historyTitle": "Previous Prescriptions",
+    "refresh": "Refresh",
+    "noHistory": "No saved prescriptions found.",
+    "scannedOn": "Scanned on"
+  },
+  "reports": {
+    "title": "Medical Report Analyzer",
+    "subtitle": "Upload your blood test or lab report for instant simplified analysis.",
+    "dropHere": "Drop Report PDF or Image Here",
+    "supports": "Supports PDF, PNG, JPG files",
+    "browse": "Browse Files",
+    "ultraSimplified": "Ultra Simplified",
+    "analyzing": "Analyzing Report...",
+    "results": "Analysis Results",
+    "keyFindings": "Key Findings",
+    "plainEnglish": "Plain English Explanation",
+    "criticalAlerts": "Critical Alerts",
+    "detailedMetrics": "Detailed Metrics",
+    "historyTitle": "Saved History",
+    "noHistory": "No saved reports found.",
+    "savedOn": "Saved on",
+    "keySummary": "Key Summary",
+    "detailedExplanation": "Detailed Explanation",
+    "criticalWarnings": "Critical Warnings",
+    "testName": "Test Name",
+    "value": "Value",
+    "range": "Reference Range",
+    "status": "Status"
+  },
+  "chat": {
+    "title": "AI Health Assistant",
+    "typeMessage": "Type a health question...",
+    "disclaimer": "This is an AI assistant, not a doctor. In an emergency, please call your local emergency number."
+  },
+  "firstAid": {
+    "title": "First Aid & Emergency",
+    "searchPlaceholder": "Describe the emergency (e.g. burn, snake bite)",
+    "getGuidance": "Get Guidance",
+    "dos": "Do's",
+    "donts": "Don'ts",
+    "whenToSeekHelp": "When to seek help",
+    "emergencyContacts": "Emergency Contacts",
+    "call": "Call"
+  }
+}

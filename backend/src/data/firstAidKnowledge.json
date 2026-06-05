@@ -1,0 +1,113 @@
+[
+  {
+    "title": "Burns",
+    "keywords": ["burn", "hot oil", "scald", "steam", "fire burn"],
+    "steps": [
+      "Move away from the heat source immediately.",
+      "Cool the burned area under cool running water for at least 20 minutes.",
+      "Cover with a sterile non-stick dressing or clean cloth."
+    ],
+    "dos": [
+      "Remove rings or tight items before swelling starts.",
+      "Seek medical care for face, hand, genital, or large burns."
+    ],
+    "donts": ["Do not apply ice.", "Do not pop blisters.", "Do not apply butter or toothpaste."],
+    "severityGuidance": "Call emergency for breathing difficulty, electrical burns, or deep/large burns."
+  },
+  {
+    "title": "Cuts and Bleeding",
+    "keywords": ["cut", "bleeding", "laceration", "blood", "wound"],
+    "steps": [
+      "Apply direct pressure with clean cloth or gauze.",
+      "Raise injured area above heart level if possible.",
+      "Once bleeding is controlled, clean and bandage the wound."
+    ],
+    "dos": ["Keep pressure continuous for several minutes.", "Seek urgent care if bleeding is heavy."],
+    "donts": ["Do not remove deeply embedded objects.", "Do not repeatedly check wound too early."],
+    "severityGuidance": "Call emergency for severe bleeding that does not stop with pressure."
+  },
+  {
+    "title": "Fracture (Broken Bone)",
+    "keywords": ["fracture", "broken bone", "bone injury", "sprain vs fracture"],
+    "steps": [
+      "Keep the injured area still and support it with a splint if trained.",
+      "Apply wrapped cold pack to reduce swelling.",
+      "Transport to medical facility without moving the limb unnecessarily."
+    ],
+    "dos": ["Immobilize joints above and below suspected fracture."],
+    "donts": ["Do not try to realign the bone.", "Do not force movement."],
+    "severityGuidance": "Call emergency if bone is exposed, severe pain, or limb is numb/blue."
+  },
+  {
+    "title": "Choking",
+    "keywords": ["choking", "cannot breathe", "food stuck", "airway blocked"],
+    "steps": [
+      "Ask if the person can cough or speak.",
+      "Give 5 firm back blows between shoulder blades.",
+      "If ineffective, give abdominal thrusts until object is expelled."
+    ],
+    "dos": ["Call emergency services immediately if person becomes unresponsive."],
+    "donts": ["Do not perform blind finger sweeps."],
+    "severityGuidance": "Emergency: no breathing, cyanosis, or loss of consciousness."
+  },
+  {
+    "title": "Heart Attack",
+    "keywords": ["heart attack", "chest pain", "cardiac", "pressure in chest"],
+    "steps": [
+      "Call emergency services immediately.",
+      "Help person sit and stay calm.",
+      "If not allergic and advised, chew aspirin while awaiting help."
+    ],
+    "dos": ["Begin CPR if person collapses and is not breathing normally."],
+    "donts": ["Do not leave the person alone."],
+    "severityGuidance": "Emergency condition: immediate ambulance response required."
+  },
+  {
+    "title": "Stroke",
+    "keywords": ["stroke", "face droop", "slurred speech", "weakness one side"],
+    "steps": [
+      "Use FAST check: Face, Arm, Speech, Time.",
+      "Call emergency services immediately.",
+      "Keep person comfortable and monitor breathing."
+    ],
+    "dos": ["Note symptom start time for doctors."],
+    "donts": ["Do not give food, drink, or medications unless instructed."],
+    "severityGuidance": "Time-critical emergency: immediate hospital care is essential."
+  },
+  {
+    "title": "Fainting",
+    "keywords": ["fainting", "passed out", "syncope", "dizzy collapse"],
+    "steps": [
+      "Lay person flat on back and elevate legs.",
+      "Loosen tight clothing and ensure fresh air.",
+      "Monitor responsiveness and breathing."
+    ],
+    "dos": ["Call emergency if recovery is delayed or injury occurred in fall."],
+    "donts": ["Do not give food/drink until fully alert."],
+    "severityGuidance": "Emergency if unconscious for more than a minute or with chest pain."
+  },
+  {
+    "title": "Poisoning",
+    "keywords": ["poison", "chemical ingestion", "toxic", "overdose"],
+    "steps": [
+      "Move person away from source and ensure scene safety.",
+      "Call poison control or emergency services immediately.",
+      "Provide product/medicine details to responders."
+    ],
+    "dos": ["Follow poison control instructions carefully."],
+    "donts": ["Do not induce vomiting unless specifically instructed."],
+    "severityGuidance": "High risk emergency, especially with breathing problems or confusion."
+  },
+  {
+    "title": "Allergic Reaction",
+    "keywords": ["allergy", "anaphylaxis", "swelling", "rash", "bee sting"],
+    "steps": [
+      "Remove known trigger if possible.",
+      "Use epinephrine auto-injector if prescribed.",
+      "Call emergency services, especially for breathing difficulty."
+    ],
+    "dos": ["Lay person down and monitor breathing until help arrives."],
+    "donts": ["Do not delay emergency care after epinephrine."],
+    "severityGuidance": "Emergency if throat swelling, wheezing, or low blood pressure signs occur."
+  }
+]

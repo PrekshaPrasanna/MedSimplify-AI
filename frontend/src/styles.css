@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply m-0 antialiased font-sans bg-gradient-main text-slate-800;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  /* Layout Containers */
+  .app-container {
+    @apply max-w-md mx-auto min-h-screen relative overflow-hidden sm:max-w-4xl pt-8 pb-24 px-6;
+  }
+
+  /* Cards */
+  .card-light {
+    @apply rounded-[32px] bg-[#f4f7fc]/95 p-6 backdrop-blur-2xl shadow-neumorphic-light transition-all duration-300 border border-white/60;
+  }
+  
+  .card-dark {
+    @apply rounded-[32px] bg-[#343852]/80 p-6 backdrop-blur-2xl shadow-neumorphic-dark transition-all duration-300 border border-white/10 text-white;
+  }
+
+  /* Inputs */
+  .input-field {
+    @apply w-full rounded-full bg-[#e6edf8] shadow-inner px-6 py-4 text-sm text-[#2a2d43] outline-none transition-all duration-300 placeholder:text-slate-400 border border-transparent;
+  }
+  .input-field:focus {
+    @apply ring-2 ring-primary/40 bg-white border-primary/20;
+  }
+  
+  .input-field-dark {
+    @apply w-full rounded-full bg-[#24273a] shadow-inner px-6 py-4 text-sm text-white outline-none transition-all duration-300 placeholder:text-slate-400 border border-transparent;
+  }
+  .input-field-dark:focus {
+    @apply ring-2 ring-primary/40 border-primary/20;
+  }
+
+  /* Override for Textareas to prevent clipping from fully rounded borders */
+  textarea.input-field, textarea.input-field-dark {
+    @apply rounded-[24px] py-5;
+  }
+
+  /* Buttons - ALL STRICTLY PILL-SHAPED (Circular ends) */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#2a2d43] px-8 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 active:translate-y-0 active:scale-95 shadow-neumorphic-dark;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#f4f7fc] border border-transparent px-8 py-4 text-sm font-semibold text-[#2a2d43] transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 active:translate-y-0 active:scale-95 shadow-sm;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent-emergency px-8 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 active:translate-y-0 active:scale-95 shadow-[0_10px_20px_rgba(244,63,94,0.4)];
+  }
+
+  /* Grid Action Buttons (Perfect Circles) */
+  .btn-icon {
+    @apply flex items-center justify-center h-16 w-16 rounded-full bg-[#363b56] text-slate-300 shadow-neumorphic-dark transition-all duration-300 hover:text-primary hover:shadow-glow-primary active:scale-95;
+  }
+
+  .btn-icon-active {
+    @apply flex items-center justify-center h-16 w-16 rounded-full bg-[#2c324e] text-primary shadow-glow-primary transition-all duration-300 active:scale-95 border border-primary/30;
+  }
+
+  /* Navigation */
+  .glass-nav {
+    @apply sticky top-0 z-40 w-full pt-4 pb-2 mb-6 flex items-center justify-between transition-all duration-300;
+  }
+
+  /* Utilities */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .animate-fade-in-up {
+    animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  
+  /* Toggle Switch (like in image) */
+  .toggle-switch {
+    @apply relative inline-flex h-7 w-12 items-center rounded-full transition-colors duration-300 focus:outline-none;
+  }
+  .toggle-switch[data-state="checked"] {
+    @apply bg-[#8b9dc3];
+  }
+  .toggle-switch[data-state="unchecked"] {
+    @apply bg-slate-300;
+  }
+  .toggle-thumb {
+    @apply inline-block h-5 w-5 transform rounded-full bg-white transition-transform duration-300 shadow-sm;
+  }
+  .toggle-switch[data-state="checked"] .toggle-thumb {
+    @apply translate-x-6 bg-[#3e4462];
+  }
+  .toggle-switch[data-state="unchecked"] .toggle-thumb {
+    @apply translate-x-1;
+  }
+}
